@@ -1,0 +1,15 @@
+
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#f4f6f8}
+.navbar{background:#0a3d62;padding:15px}
+.navbar a{color:#fff;margin-right:20px;text-decoration:none;font-weight:bold}
+.navbar a:hover{text-decoration:underline}
+.container{padding:30px;text-align:center}
+h2{color:#0a3d62}
+form{background:#fff;width:380px;margin:20px auto;padding:20px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+input,select,button{width:100%;padding:10px;margin:8px 0}
+button{background:#0a3d62;color:#fff;border:none;cursor:pointer}
+table{width:90%;margin:auto;border-collapse:collapse;background:#fff}
+th{background:#0a3d62;color:#fff}
+th,td{border:1px solid #ccc;padding:10px;text-align:center}
+.action a{margin:0 5px;color:#0a3d62;text-decoration:none;font-weight:bold}
